@@ -1,0 +1,16 @@
+{
+  "title": "FORM-20586 Part 2: Resolution of Problem 2.4 (Invertibility of Infinite Totally Positive Matrices)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) formalization and independent Python verification resolving Problem 2.4 of:",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
