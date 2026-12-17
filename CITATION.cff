@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "FORM-20586 Part 2: Resolution of Problem 2.4 (Invertibility of Infinite Totally Positive Matrices)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/infinite-tp-invertibility-p24-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-17"
